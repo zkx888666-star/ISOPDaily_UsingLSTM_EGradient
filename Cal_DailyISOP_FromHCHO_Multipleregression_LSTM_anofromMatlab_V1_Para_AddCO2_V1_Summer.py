@@ -90,7 +90,7 @@ print(f"CPU cores available: {mp.cpu_count()}")
 # =============================================================================
 DEVICE      = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 SEQ_LEN     = 150         # LSTM回望窗口（月）
-HIDDEN_DIM  = 128        # 隐层维度
+HIDDEN_DIM  = 8        # 隐层维度
 NUM_LAYERS  = 2          # LSTM层数
 DROPOUT     = 0.2
 PATIENCE    = 40         # 早停耐心轮次
